@@ -1,0 +1,301 @@
+@font-face {
+    font-family: Lecker;
+    src: url(./LeckerliOne-Regular.woff2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    font-family: Lecker;
+    color: white;
+    scroll-behavior: smooth;
+    background-color: black;
+}
+
+.container {
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(255, 149, 0);
+    padding: 10px;
+}
+
+.container nav {
+    height: 20vmin;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 1000px;
+}
+
+h1,
+span,
+ol,
+ul,
+p {
+    color: rgb(77, 45, 9);
+}
+
+.container nav h1 {
+    padding: 10px;
+    font-size: 10vmin;
+    color: black;
+    border-bottom: 1px solid rgb(255, 0, 0);
+    transition: all ease 2s;
+}
+
+.container nav h1:hover {
+    transform: rotateX(40deg);
+
+    transform: rotateY(320deg);
+}
+
+.container .define {
+    margin-top: 3vmin;
+    height: 60%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    perspective: 1000px;
+}
+
+.container .define .part1 {
+    width: 49%;
+    height: 100%;
+    border-radius: 50px;
+    background-color: rgba(246, 174, 75, 0.551);
+    transition: all ease 2s;
+}
+
+.container .define .part1:hover {
+    transform: rotateY(6deg);
+}
+
+.container .define .part1 h1 {
+    text-align: center;
+    font-size: 5vmin;
+    padding: 10px;
+    text-decoration: underline;
+
+}
+
+.container .define .part1 p {
+    text-align: justify;
+    font-size: 3vmin;
+    padding: 10px;
+}
+
+.container .define .parent {
+    width: 49%;
+    height: 100%;
+    perspective: 1000px;
+    background-color: transparent;
+}
+
+.container .define .parent .inner {
+    position: relative;
+    border-radius: 50px;
+    height: 100%;
+    width: 100%;
+    transition: all ease 1s;
+    transform-style: preserve-3d;
+    background-color: rgba(246, 174, 75, 0.551);
+}
+
+.container .define .parent:hover .inner {
+    transform: rotateY(180deg);
+}
+
+.container .define .parent .inner .part2 {
+    width: 100%;
+    height: 100%;
+    border-radius: 50px;
+    position: absolute;
+    backface-visibility: hidden;
+
+}
+
+.container .define .parent .inner .part2 h1 {
+    text-align: center;
+    font-size: 5vmin;
+    padding: 10px;
+    text-decoration: underline;
+
+}
+
+.container .define .parent .inner .part2 ul {
+    padding-left: 30px;
+    font-size: 3vmin;
+    margin-left: 5px;
+    text-align: justify;
+
+}
+
+.container .define .parent .inner .part2 ol {
+    padding-left: 30px;
+    margin-left: 8px;
+    padding-bottom: 20px;
+    font-size: 3vmin;
+}
+
+.container .define .parent .inner .part3 {
+    width: 100%;
+    border-radius: 50px;
+    position: absolute;
+    height: 100%;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    padding: 10px;
+}
+
+.container .define .parent .inner .part3 h1 {
+    text-align: center;
+    font-size: 5vmin;
+    padding: 10px;
+    text-decoration: underline;
+}
+
+.container .define .parent .part3 ul {
+    padding-left: 30px;
+    font-size: 2.5vmin;
+    margin-left: 5px;
+    text-align: justify;
+
+
+}
+
+.container .define .parent .part3 ul span {
+    text-transform: capitalize;
+    font-size: 4vmin;
+    text-decoration: underline;
+}
+
+.fabActivity {
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    padding: 20px;
+}
+
+.fabActivity .part1 {
+    height: 50vh;
+    background-color: rgba(15, 245, 214, 0.05);
+    border-bottom-right-radius: 50%;
+}
+
+.fabActivity .part1 h1 {
+    text-align: center;
+    font-size: 8vmin;
+    color: rgb(255, 128, 0);
+}
+
+.fabActivity .part1 h2 {
+    text-align: center;
+    font-size: 4vmin;
+}
+
+.fabActivity .part1 h3 {
+    padding: 20px;
+}
+
+.fabActivity .part1 ol {
+    padding-left: 40px;
+}
+
+.fabActivity .part1 li {
+    color: white;
+    font-size: 2.5vmin;
+}
+
+.fabActivity .part2 {
+    height: 50vh;
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+}
+
+.fabActivity .part2 input {
+    height: 8vmin;
+    width: 30vmin;
+    margin-top: 20px;
+    margin-bottom: 5vmin;
+    font-size: 4vmin;
+    text-align: center;
+    transition: all ease 1s;
+    background-color: #FF9500;
+    font-family: lecker;
+}
+
+.fabActivity .part2 input::placeholder {
+    color: white;
+}
+
+.fabActivity .part2 input:focus {
+    outline: none;
+    font-size: 4.3vmin;
+    text-align: center;
+}
+
+.fabActivity .part2 h2 {
+    width: 100%;
+    text-align: center;
+    transition: all ease 2s;
+    overflow: scroll;
+    overflow-x: hidden;
+    overflow-y: visible;
+}
+
+@media only screen and (max-width: 600px) {
+  .container nav {
+    height: 15vh;
+}
+.container .define {
+    margin-top: 3vmin;
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    perspective: 1000px;
+}
+
+.container .define .part1 {
+    width: 100%;
+    height: fit-content;
+    border-radius: 50px;
+    background-color: rgba(246, 174, 75, 0.551);
+    transition: all ease 2s;
+}
+.container .define .part1:hover {
+    transform: rotateY(16deg);
+}
+.container .define .parent {
+    width: 100%;
+    height: 50%;
+    perspective: 1000px;
+    background-color: transparent;
+}
+.fabActivity .part2 h2{
+    transition: all ease 2s;
+}
+
+.fabActivity .part2 h2:hover{
+transform: rotateZ(360deg);
+}
+.fabActivity .part1 {
+    height: 40vh;
+    padding-top: 10px;
+    background-color: rgba(245, 199, 15, 0.173);
+    border-bottom-right-radius: 40%;
+}
+}
