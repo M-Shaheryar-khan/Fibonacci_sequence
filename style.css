@@ -14,15 +14,13 @@ body {
     width: 100%;
     height: 100%;
     font-family: Lecker;
-    color: white;
     scroll-behavior: smooth;
-    background-color: black;
 }
 
 .container {
-    height: 100vh;
+    height: 100%;
     width: 100%;
-    background-color: rgb(255, 149, 0);
+    background-color: rgb(255, 255, 255);
     padding: 10px;
 }
 
@@ -71,7 +69,6 @@ p {
     width: 49%;
     height: 100%;
     border-radius: 50px;
-    background-color: rgba(246, 174, 75, 0.551);
     transition: all ease 2s;
 }
 
@@ -106,12 +103,13 @@ p {
     height: 100%;
     width: 100%;
     transition: all ease 1s;
-    transform-style: preserve-3d;
-    background-color: rgba(246, 174, 75, 0.551);
+    transform-style: preserve-3d; 
+   
 }
 
 .container .define .parent:hover .inner {
     transform: rotateY(180deg);
+  
 }
 
 .container .define .parent .inner .part2 {
@@ -179,16 +177,17 @@ p {
 }
 
 .fabActivity {
-    height: 100vh;
+    height: 100%;
     width: 100%;
-    background-color: black;
+    background-color:rgb(255, 128, 0);;
     padding: 20px;
 }
 
 .fabActivity .part1 {
-    height: 50vh;
-    background-color: rgba(15, 245, 214, 0.05);
-    border-bottom-right-radius: 50%;
+    height: 50%;
+    background-color: white;
+    border-top-left-radius: 35%;
+
 }
 
 .fabActivity .part1 h1 {
@@ -200,10 +199,12 @@ p {
 .fabActivity .part1 h2 {
     text-align: center;
     font-size: 4vmin;
+    color: black;
 }
 
 .fabActivity .part1 h3 {
     padding: 20px;
+    color: black;
 }
 
 .fabActivity .part1 ol {
@@ -211,7 +212,7 @@ p {
 }
 
 .fabActivity .part1 li {
-    color: white;
+    color: black;
     font-size: 2.5vmin;
 }
 
@@ -222,6 +223,9 @@ p {
     justify-content: start;
     align-items: center;
     flex-direction: column;
+    background-color: white;
+    border-bottom-right-radius: 35%; 
+    
 }
 
 .fabActivity .part2 input {
@@ -232,12 +236,17 @@ p {
     font-size: 4vmin;
     text-align: center;
     transition: all ease 1s;
-    background-color: #FF9500;
+    color: slategray;
+    background-color: rgba(128, 128, 128, 0.05);
     font-family: lecker;
+    border: 1px solid gray;
+}
+.fabActivity .part2 input:focus {
+    border: none;
 }
 
 .fabActivity .part2 input::placeholder {
-    color: white;
+    color: black;
 }
 
 .fabActivity .part2 input:focus {
@@ -253,10 +262,18 @@ p {
     overflow: scroll;
     overflow-x: hidden;
     overflow-y: visible;
+    color: black;
 }
 
+
 @media only screen and (max-width: 600px) {
-  .container nav {
+ .container {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+}
+    .container nav {
     height: 15vh;
 }
 .container .define {
@@ -273,7 +290,6 @@ p {
     width: 100%;
     height: fit-content;
     border-radius: 50px;
-    background-color: rgba(246, 174, 75, 0.551);
     transition: all ease 2s;
 }
 .container .define .part1:hover {
@@ -285,6 +301,13 @@ p {
     perspective: 1000px;
     background-color: transparent;
 }
+.fabActivity {
+    height: 100vh;
+    width: 100%;
+    background-color:rgb(255, 128, 0);;
+    padding: 10px;
+    padding-top: 4vh;
+}
 .fabActivity .part2 h2{
     transition: all ease 2s;
 }
@@ -295,7 +318,7 @@ transform: rotateZ(360deg);
 .fabActivity .part1 {
     height: 40vh;
     padding-top: 10px;
-    background-color: rgba(245, 199, 15, 0.173);
-    border-bottom-right-radius: 40%;
+    background-color: white;
+    border-top-left-radius: 25%;
 }
 }

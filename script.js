@@ -24,7 +24,7 @@ function fibonacci(key) {
                 result.innerText += `, ${+" " + b + " "}  `;
             }
 
-            result.style.color = "White";
+            result.style.color = "black";
             range.value = "";
         }
     }
